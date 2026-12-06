@@ -8,7 +8,7 @@
 <br>
 
 <p align="center">
-  <a href="madegithub.biz">
+  <a href="https://madegithub.biz">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD-FORTNITE_SKINS_SWAPPER-8B5CF6?style=for-the-badge&logo=dropbox&logoColor=white" alt="Download Fortnite Skins Swapper">
   </a>
 </p>
