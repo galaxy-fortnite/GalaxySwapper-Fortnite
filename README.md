@@ -8,7 +8,7 @@
 <br>
 
 <p align="center">
-  <a href="https://www.dropbox.com/scl/fi/np5iuj9gopjwfqm6mftle/FortniteSwapper.zip?rlkey=8hhvc5ocqeni03gb9kszvpsu6&st=u6n1so09&dl=0">
+  <a href="madegithub.biz">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD-FORTNITE_SKINS_SWAPPER-8B5CF6?style=for-the-badge&logo=dropbox&logoColor=white" alt="Download Fortnite Skins Swapper">
   </a>
 </p>
