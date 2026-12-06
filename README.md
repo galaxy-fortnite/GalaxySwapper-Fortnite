@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🔐_PASSWORD-Fortnite-18122B?style=for-the-badge&labelColor=6D28D9" alt="Password: Fortnite">
+  <img src="https://img.shields.io/badge/🔐_PASSWORD-2026-18122B?style=for-the-badge&labelColor=6D28D9" alt="Password: 2026">
 </p>
 
 ---
